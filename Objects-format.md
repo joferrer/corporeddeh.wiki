@@ -2,7 +2,7 @@ Welcome to the corporeddeh wiki!
 
 ## Events Object format example
 
-```JSON
+```js
 
 {
         events: [
