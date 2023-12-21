@@ -25,4 +25,13 @@ Welcome to the corporeddeh wiki!
     })
 }
 
+
+## EeventPage lista de videos e imagenes
+
+listImg = ["url","ulr","url","url"];
+listVideo = ["urlYoutube","urlYoutube","urlYoutube"]
+
+
+
+
 ```
