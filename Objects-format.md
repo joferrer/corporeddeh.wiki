@@ -26,14 +26,19 @@ Welcome to the corporeddeh wiki!
 }
 
 
+```
+
 ## EeventPage lista de videos e imagenes
+```js
 
 listImg = ["url","ulr","url","url"];
 listVideo = ["urlYoutube","urlYoutube","urlYoutube"]
 
+```
 
 ## Objeto Evento para EventPages: 
 
+```js
 const array = [
   {
     id: "1",
