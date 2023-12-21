@@ -32,6 +32,22 @@ listImg = ["url","ulr","url","url"];
 listVideo = ["urlYoutube","urlYoutube","urlYoutube"]
 
 
+## Objeto Evento para EventPages: 
 
+const array = [
+  {
+    id: "1",
+    titulo: "Titulo",
+    descripcion: "Una descripcion Larga...........",
+    fecha: "20/20/2023",
+    imagen: [imagen, imagen, imagen, imagen, imagen],
+  },
+  {
+    id: "2",
+    titulo: "Titulo",
+    descripcion: "Una descripcion Larga...........",
+    fecha: "20/20/2023",
+    imagen: [imagen, imagen, imagen, imagen, imagen],
+  }]
 
 ```
