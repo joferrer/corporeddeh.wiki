@@ -45,14 +45,14 @@ const array = [
     titulo: "Titulo",
     descripcion: "Una descripcion Larga...........",
     fecha: "20/20/2023",
-    imagen: [imagen, imagen, imagen, imagen, imagen],
+    imagen: imagenURL
   },
   {
     id: "2",
     titulo: "Titulo",
     descripcion: "Una descripcion Larga...........",
     fecha: "20/20/2023",
-    imagen: [imagen, imagen, imagen, imagen, imagen],
+    imagen: imagenURL
   }]
 
 ```
