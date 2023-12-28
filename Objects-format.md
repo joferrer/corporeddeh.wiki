@@ -56,3 +56,33 @@ const array = [
   }]
 
 ```
+
+
+##objeto de documentos 
+
+```js
+const array = [
+  {
+    id: "1",
+    titulo: "Titulo",
+    fecha: "20/20/2023",
+    descripcion: "Una descripcion corta, y mas cositas para ver como queda",
+    url: "url",
+  },
+  {
+    id: "2",
+    titulo: "Titulo",
+    fecha: "20/20/2023",
+    descripcion: "Una descripcion corta, y mas cositas para ver como queda",
+    url: "url",
+  },
+  {
+    id: "3",
+    titulo: "Titulo",
+    fecha: "20/20/2023",
+    descripcion: "Una descripcion corta, y mas cositas para ver como queda",
+    url: "url",
+  },
+];
+
+```
