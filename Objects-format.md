@@ -58,7 +58,7 @@ const array = [
 ```
 
 
-##objeto de documentos 
+## Objeto de documentos 
 
 ```js
 const array = [
