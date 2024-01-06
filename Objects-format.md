@@ -73,12 +73,14 @@ const array = [
     titulo: "Titulo 20/20/2023",
     descripcion: "Una descripcion corta, y mas cositas para ver como queda",
     url: "url",
+    nombreDoc: "nombreDocumento"
   },
   {
     id: "3",
     titulo: "Titulo 20/20/2023",
     descripcion: "Una descripcion corta, y mas cositas para ver como queda",
     url: "url",
+    nombreDoc: "nombreDocumento"
   },
 ];
 
